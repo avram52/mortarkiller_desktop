@@ -1,4 +1,3 @@
-TIẾNG VIỆT https://www.youtube.com/watch?v=zDDEs7hV26g
 
 ENGLISH АНГЛИЙСКИЙ https://www.youtube.com/watch?v=J3k6MBuneEI
 
